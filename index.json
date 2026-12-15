@@ -1,5 +1,5 @@
 {
-   "updated_at": "2026-12-14T11:26:31.123687201Z",
+   "updated_at": "2026-12-15T17:30:41.387456544Z",
    "packages": [
       {
          "id": "pkg:golang/github.com/aquasecurity/trivy",
